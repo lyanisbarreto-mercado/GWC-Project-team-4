@@ -1,0 +1,12 @@
+body {
+    font-family: pixel; /* Add the font here */
+}
+
+/* Top Nav Login */
+top-nav {
+    position: relative;
+    width: 1280px;
+    height: 59px;
+    background-color: #AC99FF;
+    color: #121052;
+}
